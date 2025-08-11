@@ -1,3 +1,5 @@
+#pip install plyer pyttsx3
+
 from plyer import notification as noti
 import time,os,pyttsx3
 
